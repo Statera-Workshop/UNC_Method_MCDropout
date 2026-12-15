@@ -1,0 +1,16 @@
+{
+ "name": "unc_mcdropout",
+ "group": "UNCERT",
+ "stage": "S-method",
+ "verdict": "pass",
+ "reason": "OOD detected above 0.6",
+ "metric": "OOD AUROC",
+ "value": 0.845,
+ "chance": 0.5,
+ "first10_loss": 2.41706,
+ "last10_loss": 0.53774,
+ "gpu_h": 0.001,
+ "gpu": "1",
+ "date": "2026-12-14 15:45",
+ "notes": "single-model max-softmax AUROC 0.782"
+}
